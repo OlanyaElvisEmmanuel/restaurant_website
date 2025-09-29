@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations - Zodongo Bar & Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>ZODONGO</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">HOME</a></li>
+                <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                <li><a href="menu.html" class="nav-link">MENU</a></li>
+                <li><a href="events.html" class="nav-link">EVENTS</a></li>
+                <li><a href="gallery.html" class="nav-link">GALLERY</a></li>
+                <li><a href="reservations.html" class="nav-link active">RESERVATIONS</a></li>
+                <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="page-title">Reservations</h1>
+                    <p class="page-subtitle">Book your table or private event</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="reservation-form-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card shadow">
+                        <div class="card-header bg-dark text-white text-center">
+                            <h3 class="mb-0">Make a Reservation</h3>
+                        </div>
+                        <div class="card-body p-4">
+                            <form id="reservationForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="name" class="form-label">Full Name *</label>
+                                        <input type="text" class="form-control" id="name" name="name" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="email" class="form-label">Email *</label>
+                                        <input type="email" class="form-control" id="email" name="email" required>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="phone" class="form-label">Phone Number *</label>
+                                        <input type="tel" class="form-control" id="phone" name="phone" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="guests" class="form-label">Number of Guests *</label>
+                                        <select class="form-select" id="guests" name="guests" required>
+                                            <option value="">Select guests</option>
+                                            <option value="1">1 Guest</option>
+                                            <option value="2">2 Guests</option>
+                                            <option value="3">3 Guests</option>
+                                            <option value="4">4 Guests</option>
+                                            <option value="5">5 Guests</option>
+                                            <option value="6">6 Guests</option>
+                                            <option value="7">7+ Guests</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="date" class="form-label">Date *</label>
+                                        <input type="date" class="form-control" id="date" name="date" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="time" class="form-label">Time *</label>
+                                        <input type="time" class="form-control" id="time" name="time" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="occasion" class="form-label">Occasion</label>
+                                    <select class="form-select" id="occasion" name="occasion">
+                                        <option value="">Select occasion</option>
+                                        <option value="birthday">Birthday</option>
+                                        <option value="anniversary">Anniversary</option>
+                                        <option value="business">Business Meeting</option>
+                                        <option value="date">Date Night</option>
+                                        <option value="family">Family Gathering</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Special Requests</label>
+                                    <textarea class="form-control" id="message" name="message" rows="4" placeholder="Any special dietary requirements, accessibility needs, or other requests..."></textarea>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-warning btn-lg px-5">Make Reservation</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Booking Options -->
+    <section class="quick-booking py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2>Quick Booking Options</h2>
+                    <p class="lead">Choose the most convenient way to book</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="booking-option-card text-center p-4 h-100">
+                        <i class="fab fa-whatsapp fa-3x text-warning mb-3"></i>
+                        <h4>WhatsApp Booking</h4>
+                        <p>Book instantly via WhatsApp for quick reservations</p>
+                        <a href="https://wa.me/256XXXXXXXXX" class="btn btn-success" target="_blank">
+                            <i class="fab fa-whatsapp me-2"></i>Book on WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="booking-option-card text-center p-4 h-100">
+                        <i class="fas fa-phone fa-3x text-warning mb-3"></i>
+                        <h4>Call Us Directly</h4>
+                        <p>Speak with our staff for personalized service</p>
+                        <a href="tel:+256XXXXXXXXX" class="btn btn-outline-warning">
+                            <i class="fas fa-phone me-2"></i>Call Now
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="booking-option-card text-center p-4 h-100">
+                        <i class="fas fa-envelope fa-3x text-warning mb-3"></i>
+                        <h4>Email Reservations</h4>
+                        <p>Send us an email for group bookings and events</p>
+                        <a href="mailto:info@zodongo.com" class="btn btn-outline-warning">
+                            <i class="fas fa-envelope me-2"></i>Email Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Booking -->
+    <section class="event-booking py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2>Private Events & Parties</h2>
+                    <p class="lead">Host your special event at Zodongo</p>
+                    <p>Whether it's a birthday party, corporate event, or private celebration, we have the perfect space and packages for you.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6 mb-4">
+                            <div class="event-package">
+                                <h5>Small Groups (2-8 people)</h5>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-warning me-2"></i>Private table reservation</li>
+                                    <li><i class="fas fa-check text-warning me-2"></i>Custom menu options</li>
+                                    <li><i class="fas fa-check text-warning me-2"></i>Special decorations</li>
+                                </ul>
+                                <p class="text-warning fw-bold">Starting from UGX 50,000</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="event-package">
+                                <h5>Large Groups (9+ people)</h5>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-warning me-2"></i>Private section or full venue</li>
+                                    <li><i class="fas fa-check text-warning me-2"></i>Full catering service</li>
+                                    <li><i class="fas fa-check text-warning me-2"></i>Entertainment options</li>
+                                    <li><i class="fas fa-check text-warning me-2"></i>Event coordination</li>
+                                </ul>
+                                <p class="text-warning fw-bold">Starting from UGX 100,000</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="btn btn-warning btn-lg mt-3">Contact Us for Event Planning</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Hours -->
+    <section class="restaurant-hours py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2>Restaurant Hours</h2>
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <h5>Regular Hours</h5>
+                            <p>Monday - Sunday: 10:00 AM - 2:00 AM</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>Happy Hour</h5>
+                            <p>Daily: 5:00 PM - 7:00 PM</p>
+                            <p class="text-warning">50% off all drinks</p>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h5>Special Hours</h5>
+                        <p>We may have extended hours during special events and holidays. Check our social media for updates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policies -->
+    <section class="policies py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="text-center mb-5">Reservation Policies</h2>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="policy-card">
+                                <h5><i class="fas fa-clock text-warning me-2"></i>Reservation Time</h5>
+                                <p>Please arrive within 15 minutes of your reservation time. Late arrivals may result in table reassignment.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="policy-card">
+                                <h5><i class="fas fa-users text-warning me-2"></i>Group Size</h5>
+                                <p>For groups larger than 8 people, please contact us directly for special arrangements and pricing.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="policy-card">
+                                <h5><i class="fas fa-calendar-times text-warning me-2"></i>Cancellation</h5>
+                                <p>Please cancel at least 2 hours in advance. No-shows may be subject to a cancellation fee.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="policy-card">
+                                <h5><i class="fas fa-child text-warning me-2"></i>Children</h5>
+                                <p>Children are welcome! We have high chairs and a kids menu available upon request.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ZODONGO</h3>
+                    <p>Good Food, Good Vibes, All Day & Night</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Eden Road, Gulu</p>
+                    <p>+256 XXX XXX XXX</p>
+                    <p>info@zodongo.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates and special offers</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zodongo Bar & Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

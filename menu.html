@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Zodongo Bar & Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>ZODONGO</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">HOME</a></li>
+                <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                <li><a href="menu.html" class="nav-link active">MENU</a></li>
+                <li><a href="events.html" class="nav-link">EVENTS</a></li>
+                <li><a href="gallery.html" class="nav-link">GALLERY</a></li>
+                <li><a href="reservations.html" class="nav-link">RESERVATIONS</a></li>
+                <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="page-title">Our Menu</h1>
+                    <p class="page-subtitle">Delicious dishes crafted with love</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Navigation -->
+    <section class="menu-nav py-4 bg-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <ul class="nav nav-pills justify-content-center" id="menuTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="local-tab" data-bs-toggle="pill" data-bs-target="#local" type="button" role="tab">
+                                Local Dishes
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="fastfood-tab" data-bs-toggle="pill" data-bs-target="#fastfood" type="button" role="tab">
+                                Fast Food
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="drinks-tab" data-bs-toggle="pill" data-bs-target="#drinks" type="button" role="tab">
+                                Drinks
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="specials-tab" data-bs-toggle="pill" data-bs-target="#specials" type="button" role="tab">
+                                Specials
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section class="menu-content py-5">
+        <div class="container">
+            <div class="tab-content" id="menuTabsContent">
+                <!-- Local Dishes -->
+                <div class="tab-pane fade show active" id="local" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Matooke & Beef Stew</h5>
+                                    <p class="card-text">Traditional steamed bananas with tender beef stew</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 15,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Luwombo</h5>
+                                    <p class="card-text">Chicken or beef cooked in banana leaves</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 18,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Rolex</h5>
+                                    <p class="card-text">Ugandan street food - chapati with eggs and vegetables</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 8,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Posho & Beans</h5>
+                                    <p class="card-text">Traditional maize meal with seasoned beans</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 12,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Groundnut Sauce</h5>
+                                    <p class="card-text">Rich peanut sauce with vegetables and meat</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 14,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Fish Stew</h5>
+                                    <p class="card-text">Fresh fish in tomato and onion sauce</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 16,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fast Food -->
+                <div class="tab-pane fade" id="fastfood" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Zodongo Burger</h5>
+                                    <p class="card-text">Juicy beef patty with fresh vegetables and special sauce</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 12,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Chicken Wings</h5>
+                                    <p class="card-text">Crispy wings with your choice of sauce</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 10,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">French Fries</h5>
+                                    <p class="card-text">Golden crispy fries with seasoning</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 6,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Pizza Margherita</h5>
+                                    <p class="card-text">Classic pizza with tomato, mozzarella, and basil</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 20,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Chicken Sandwich</h5>
+                                    <p class="card-text">Grilled chicken breast with fresh vegetables</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 11,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Nachos Supreme</h5>
+                                    <p class="card-text">Loaded nachos with cheese, jalapeños, and sour cream</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 9,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="tab-pane fade" id="drinks" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Local Beers</h5>
+                                    <p class="card-text">Nile Special, Bell Lager, Club Beer</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 5,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Cocktails</h5>
+                                    <p class="card-text">Mojito, Margarita, Zodongo Special</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 12,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Fresh Juices</h5>
+                                    <p class="card-text">Mango, Passion, Orange, Pineapple</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 8,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Soft Drinks</h5>
+                                    <p class="card-text">Coca Cola, Fanta, Sprite, Water</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 3,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Coffee & Tea</h5>
+                                    <p class="card-text">Espresso, Cappuccino, African Tea</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 4,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Wine Selection</h5>
+                                    <p class="card-text">Red and white wines from local and international vineyards</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 15,000</span>
+                                        <button class="btn btn-outline-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Specials -->
+                <div class="tab-pane fade" id="specials" role="tabpanel">
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100 border-warning">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Weekend BBQ</h5>
+                                    <p class="card-text">Grilled meats with local spices</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 20,000</span>
+                                        <button class="btn btn-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100 border-warning">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Happy Hour</h5>
+                                    <p class="card-text">50% off all drinks (5-7 PM)</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">Daily</span>
+                                        <button class="btn btn-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100 border-warning">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Student Special</h5>
+                                    <p class="card-text">10% off with student ID</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">Always</span>
+                                        <button class="btn btn-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100 border-warning">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Family Combo</h5>
+                                    <p class="card-text">Meal for 4 people with drinks</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 35,000</span>
+                                        <button class="btn btn-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100 border-warning">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Date Night Special</h5>
+                                    <p class="card-text">Romantic dinner for two with wine</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 45,000</span>
+                                        <button class="btn btn-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="menu-item card h-100 border-warning">
+                                <div class="menu-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">Group Package</h5>
+                                    <p class="card-text">Perfect for parties and celebrations</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="price text-warning fw-bold">UGX 60,000</span>
+                                        <button class="btn btn-warning btn-sm">Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ZODONGO</h3>
+                    <p>Good Food, Good Vibes, All Day & Night</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Eden Road, Gulu</p>
+                    <p>+256 XXX XXX XXX</p>
+                    <p>info@zodongo.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates and special offers</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zodongo Bar & Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

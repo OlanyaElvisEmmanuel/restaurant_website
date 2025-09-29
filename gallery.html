@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Zodongo Bar & Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>ZODONGO</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">HOME</a></li>
+                <li><a href="about.html" class="nav-link">ABOUT</a></li>
+                <li><a href="menu.html" class="nav-link">MENU</a></li>
+                <li><a href="events.html" class="nav-link">EVENTS</a></li>
+                <li><a href="gallery.html" class="nav-link active">GALLERY</a></li>
+                <li><a href="reservations.html" class="nav-link">RESERVATIONS</a></li>
+                <li><a href="contact.html" class="nav-link">CONTACT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="page-title">Gallery</h1>
+                    <p class="page-subtitle">Capturing our vibrant atmosphere</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <ul class="nav nav-pills justify-content-center" id="galleryTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="all-tab" data-bs-toggle="pill" data-bs-target="#all" type="button" role="tab">
+                                All Photos
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="food-tab" data-bs-toggle="pill" data-bs-target="#food" type="button" role="tab">
+                                Food & Drinks
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="events-tab" data-bs-toggle="pill" data-bs-target="#events" type="button" role="tab">
+                                Events
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="interior-tab" data-bs-toggle="pill" data-bs-target="#interior" type="button" role="tab">
+                                Interior
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Content -->
+    <section class="gallery-content py-5">
+        <div class="container">
+            <div class="tab-content" id="galleryTabsContent">
+                <!-- All Photos -->
+                <div class="tab-pane fade show active" id="all" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food & Drinks -->
+                <div class="tab-pane fade" id="food" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-hamburger fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-wine-glass-alt fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-pizza-slice fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-coffee fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-cocktail fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-ice-cream fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events -->
+                <div class="tab-pane fade" id="events" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-music fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-users fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-birthday-cake fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-gamepad fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-futbol fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-microphone fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interior -->
+                <div class="tab-pane fade" id="interior" role="tabpanel">
+                    <div class="row g-3">
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-home fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-chair fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-lightbulb fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-palette fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-couch fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 col-sm-6">
+                            <div class="gallery-item" data-bs-toggle="modal" data-bs-target="#galleryModal">
+                                <div class="gallery-image">
+                                    <div class="image-placeholder">
+                                        <i class="fas fa-tv fa-2x text-warning"></i>
+                                    </div>
+                                    <div class="gallery-overlay">
+                                        <i class="fas fa-search-plus"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="galleryModalLabel">Gallery Image</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <div class="image-placeholder mx-auto" style="width: 100%; height: 400px;">
+                        <i class="fas fa-image fa-5x text-muted"></i>
+                        <p class="text-muted mt-3">Gallery Image Preview</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-warning">Download</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Social Media Section -->
+    <section class="social-gallery py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2>Follow Our Social Media</h2>
+                    <p class="lead">See more photos and updates on our social platforms</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="social-card text-center p-4">
+                        <i class="fab fa-instagram fa-3x text-warning mb-3"></i>
+                        <h5>Instagram</h5>
+                        <p>Follow us for daily food and event photos</p>
+                        <a href="#" class="btn btn-outline-warning">Follow @zodongo</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="social-card text-center p-4">
+                        <i class="fab fa-facebook fa-3x text-warning mb-3"></i>
+                        <h5>Facebook</h5>
+                        <p>Stay updated with events and special offers</p>
+                        <a href="#" class="btn btn-outline-warning">Like Our Page</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="social-card text-center p-4">
+                        <i class="fab fa-whatsapp fa-3x text-warning mb-3"></i>
+                        <h5>WhatsApp</h5>
+                        <p>Send us photos from your visit</p>
+                        <a href="#" class="btn btn-outline-warning">Share Photos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ZODONGO</h3>
+                    <p>Good Food, Good Vibes, All Day & Night</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="reservations.html">Reservations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Eden Road, Gulu</p>
+                    <p>+256 XXX XXX XXX</p>
+                    <p>info@zodongo.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates and special offers</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zodongo Bar & Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
